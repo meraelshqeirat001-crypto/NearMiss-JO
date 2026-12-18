@@ -1,0 +1,8 @@
+NearMiss-JO fixed deployment package
+
+IMPORTANT: Upload/replace the files at the ROOT of the NearMiss-JO repository.
+Keep these files together at repository root:
+index.html, report.html, dashboard.html, history.html, learning.html, privacy.html, app.js, style.css, README.md
+
+Do not place app.js or style.css inside an assets folder for this package.
+Then wait for GitHub Pages to publish and refresh the website.
